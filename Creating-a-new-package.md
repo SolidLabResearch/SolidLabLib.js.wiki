@@ -16,6 +16,7 @@ The required files in a package are the following:
 * `package.json`: The metadata file of the npm package.
 * `README.md`: The description of the package.
 * `lib/index.ts`: The entrypoint of your package. All classes and functions you create should be exported through here.
+* `light.ts`: The entrypoint of your light version of your package.
 * `test/`: Unit tests for your package.
 
 ## Add implementation
